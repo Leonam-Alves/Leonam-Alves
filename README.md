@@ -1,4 +1,4 @@
-### Backend & Full-Stack Developer | Java • Spring Boot • Python • PostgreSQL • Docker
+### Backend Developer | Java • Spring Boot • Python • PostgreSQL • Docker
 
 <p align="left">
   <a href="https://www.linkedin.com/in/leonamalvs/" target="_blank">
